@@ -85,16 +85,14 @@ Record actual automated/manual test results below only after running the final t
 
 ## Supporting evidence checklist
 
-- [ ] Python version screenshot
-- [ ] Python executable screenshot
-- [ ] pip version screenshot
-- [ ] Installed packages screenshot or terminal output
-- [ ] Jupyter Notebook 7.7.0 and JupyterLab 4.7.0 versions
-- [ ] Jupyter notebook open and code cells executed
-- [ ] Git version screenshot
-- [ ] Git configuration screenshot
-- [ ] Git status/add/commit/log evidence if a commit is authorized
+- [x] Python version screenshot
+- [x] Python executable screenshot
+- [x] pip version screenshot
+- [x] Jupyter package and version evidence
+- [x] Jupyter notebook execution verified
+- [x] Git version screenshot
+- [x] Git repository and status evidence
 - [ ] Program execution screenshots
-- [ ] Environment check output
+- [x] Environment check output
 
-No screenshots are fabricated. Capture only from this environment.
+Screenshots in `DAY_2\SCREENSHOTS` were copied from the user's captured environment evidence; no screenshots were fabricated.
