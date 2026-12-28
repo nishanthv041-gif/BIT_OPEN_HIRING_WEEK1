@@ -34,4 +34,8 @@ Review staged files carefully before committing. Do not stage passwords, tokens 
 4. Push only with approval: `git push -u origin main`
 5. Verify the pushed commit in GitHub.
 
-No push has been performed or claimed.
+Target remote configured for this repository:
+
+- Repository URL: `https://github.com/nishanthv041-gif/BIT_OPEN_HIRING_WEEK1.git`
+- Web URL: `https://github.com/nishanthv041-gif/BIT_OPEN_HIRING_WEEK1`
+- Branch: `main`

@@ -19,18 +19,24 @@
 
 ## Completed activities
 
-- Available Python programs in DAY_1 through DAY_4 were syntax-compiled and executed.
-- DAY_2 notebook execution completed successfully.
-- Existing images and DAY_3 screenshots were validated as non-empty PNG files.
+- All 26 Python programs in DAY_1 through DAY_4 were syntax-compiled and executed with sample and edge-case inputs.
+- DAY_2 notebook (`DAY_2/jupyter_test.ipynb`) execution completed successfully (10/10 code cells verified).
+- Existing screenshots were validated as 24 non-empty PNG files:
+  - `DAY_1/SCREENSHOT/`: `baseline.png`, `data_literacy.png`, `logicaltest.png` (3 files)
+  - `DAY_2/SCREENSHOTS/`: 3 environment/tool screenshots (`Screenshot 2026-12-28 174840.png`, `174923.png`, `175108.png`)
+  - `DAY_3/SCREENSHOTS/`: all 5 program screenshots (`variables.png`, `data_type.png`, `input_output.png`, `arithmetic_operators.png`, `type_conversion.png`)
+  - `DAY_4/SCREENSHOTS/`: all 9 program screenshots (`even_odd.png`, `positive_negative.png`, `largest_of_three.png`, `number_sequence.png`, `sum_of_numbers.png`, `multiplication_table.png`, `factorial.png`, `prime_number.png`, `sum_of_digits.png`)
+  - `DAY_5/SCREENSHOTS/`: 4 documentation/Git screenshots (`baseline_result.png`, `github_notes.png`, `test_results.png`, `git_final_commit.png`)
 - Audited Markdown relative links resolve.
 - Practice documentation for DAY_1 through DAY_5 exists.
-- No GitHub remote is configured.
+- GitHub remote `origin` is configured for `https://github.com/nishanthv041-gif/BIT_OPEN_HIRING_WEEK1.git` (`main` branch).
 
 ## Pending activities
 
 - Official Week 1 task verification
-- Missing manual screenshots, especially for DAY_4 and DAY_5
-- GitHub remote/repository link
+- Remaining manual screenshots listed in [SCREENSHOT_GUIDE.md](../SCREENSHOT_GUIDE.md):
+  - `DAY_2/SCREENSHOTS/`: `day2_environment.png`, `day2_jupyter.png`, and individual `day2_<program>.png` program screenshots
+  - `DAY_5/SCREENSHOTS/`: `day5_git_remote.png` (plus optional post-push `day5_git_status.png` / `day5_git_log.png` if required)
 - Personal and college submission fields
 - Prescribed official weekly report template
 

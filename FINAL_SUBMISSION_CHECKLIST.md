@@ -28,13 +28,13 @@ Markdown documentation is supporting evidence, not a replacement for the officia
 
 ## Repository and evidence
 
-- [ ] GitHub repository link added
-- [ ] Supporting screenshots included
-- [ ] Source code evidence available
-- [ ] Actual outputs recorded
-- [ ] Learning outcomes documented
-- [ ] Git status reviewed
-- [ ] No credentials or secrets included
+- [x] GitHub repository link added: `https://github.com/nishanthv041-gif/BIT_OPEN_HIRING_WEEK1`
+- [x] Supporting screenshots included (24 PNG screenshots across `DAY_1/SCREENSHOT/` and `DAY_2`–`DAY_5` `SCREENSHOTS/`; remaining Day 2 program/notebook screenshots and Day 5 `git remote -v` screenshot are tracked in [SCREENSHOT_GUIDE.md](SCREENSHOT_GUIDE.md))
+- [x] Source code evidence available (26 Python scripts across `DAY_1`–`DAY_4` and `DAY_2/jupyter_test.ipynb`)
+- [x] Actual outputs recorded (`DAY_5/test_results.md`, `DAY_2/day2_report.md`, `DAY_3/learning_notes.md`, `DAY_4/learning_notes.md`, and executed `DAY_2/jupyter_test.ipynb`)
+- [x] Learning outcomes documented (`DAY_1/learning_notes.md`, `DAY_2/day2_report.md`, `DAY_3/learning_notes.md`, `DAY_4/learning_notes.md`, `DAY_5/week1_summary.md`)
+- [x] Git status reviewed
+- [x] No credentials or secrets included
 
 ## Submission process
 

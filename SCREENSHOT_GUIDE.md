@@ -51,4 +51,17 @@ Capture Git status/log evidence manually:
 
 ## Already available screenshots
 
-Preserve existing files in `DAY_1\SCREENSHOT\` and `DAY_2\SCREENSHOTS\`. Do not rename or overwrite existing evidence unless intentionally organizing a copy.
+Preserve existing files across all screenshot folders. Do not rename or overwrite existing evidence unless intentionally organizing a copy.
+
+Currently present:
+- `DAY_1\SCREENSHOT\`: `baseline.png`, `data_literacy.png`, `logicaltest.png` (note: `logicaltest.png` shows Even input `12`; `day1_logic_odd.png` is optional if Odd input `17` is also needed)
+- `DAY_2\SCREENSHOTS\`: `Screenshot 2026-12-28 174840.png` (Python/pip), `Screenshot 2026-12-28 174923.png` (Jupyter versions), `Screenshot 2026-12-28 175108.png` (Git version/log/status)
+- `DAY_3\SCREENSHOTS\`: `variables.png`, `data_type.png`, `input_output.png`, `arithmetic_operators.png`, `type_conversion.png`
+- `DAY_4\SCREENSHOTS\`: `even_odd.png`, `positive_negative.png`, `largest_of_three.png`, `number_sequence.png`, `sum_of_numbers.png`, `multiplication_table.png`, `factorial.png`, `prime_number.png`, `sum_of_digits.png`
+- `DAY_5\SCREENSHOTS\`: `baseline_result.png`, `github_notes.png`, `test_results.png`, `git_final_commit.png` (`git log --oneline` and `git status` at commit `bdbdb42`)
+
+Still missing if required by your evaluator:
+- `DAY_2\SCREENSHOTS\day2_environment.png` (`environment_check.py`)
+- `DAY_2\SCREENSHOTS\day2_jupyter.png` (executed `jupyter_test.ipynb`)
+- `DAY_2\SCREENSHOTS\day2_<program>.png` (the 8 scripts under `DAY_2\programs\`)
+- `DAY_5\SCREENSHOTS\day5_git_remote.png` (`git remote -v`, plus optional updated `day5_git_status.png` / `day5_git_log.png` after pushing to GitHub)
